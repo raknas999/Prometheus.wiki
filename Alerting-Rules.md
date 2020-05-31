@@ -1,3 +1,5 @@
+Alerting Rules
+DeekshithSN edited this page 4 days ago · 1 revision
 Alerting rules are created in Prometheus very similar to how you create recording rules. We can use the same prometheus_rules.yml or, if you wish, create a different file but remember to add the reference to it in the rule_files section in prometheus.yml
 
 We will create a new group named alert_rules.
