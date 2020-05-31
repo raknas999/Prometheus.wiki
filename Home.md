@@ -1,5 +1,5 @@
 Example Queries
-DeekshithSN edited this page 7 days ago · 1 revision
+Sankar edited this page 7 days ago · 1 revision
 Now that we have at least 3 scrape targets, we can begin to run some more interesting queries that involve multiple scrape targets.
 
 scrape_duration_seconds
